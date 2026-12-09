@@ -21,25 +21,23 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h3 align="center">✦ Trabajo entregado ✦</h3>
+<h3 align="center">✦ Proyectos ✦</h3>
 
 <p align="center">
-  <img src="assets/card-gemelo-3.svg" width="49%" alt="Gemelo digital de un auditorio"/>
-  <img src="assets/card-cafe-3.svg" width="49%" alt="La cadena del café en realidad mixta, CIIE 2025 Shanghái"/>
+  <img src="assets/card-gemelo-4.svg" width="49%" alt="Gemelo digital de un auditorio"/>
+  <img src="assets/card-cafe-4.svg" width="49%" alt="La cadena del café en realidad mixta, CIIE 2025 Shanghái"/>
 </p>
 <p align="center">
-  <img src="assets/card-agro-3.svg" width="49%" alt="Productores agroecológicos"/>
-  <img src="assets/card-academico-3.svg" width="49%" alt="Proyectos de ingeniería"/>
+  <img src="assets/card-agro-4.svg" width="49%" alt="Productores agroecológicos"/>
+  <img src="assets/card-academico-4.svg" width="49%" alt="Proyectos de ingeniería"/>
 </p>
 
-<h3 align="center">✦ En lo que estoy ahora ✦</h3>
-
 <p align="center">
-  <img src="assets/card-creativo-3.svg" width="49%" alt="Suite creativa propia"/>
-  <img src="assets/card-juegos-3.svg" width="49%" alt="Juegos y herramientas 3D"/>
+  <img src="assets/card-creativo-4.svg" width="49%" alt="Suite creativa propia"/>
+  <img src="assets/card-juegos-4.svg" width="49%" alt="Juegos y herramientas 3D"/>
 </p>
 <p align="center">
-  <img src="assets/card-ia-3.svg" width="49%" alt="IA local y agentes"/>
+  <img src="assets/card-ia-4.svg" width="49%" alt="IA local y agentes"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -47,7 +45,7 @@
 <h3 align="center">✦ Stack · la carrera ✦</h3>
 
 <p align="center">
-  <img src="assets/carrera-galope.svg" width="100%" alt="Carrera de caballos con mi stack en banderines: Python, TypeScript, C#, React, Next.js, FastAPI, Unity, WebXR, Blender, Supabase, PostgreSQL, Firebase, Docker, Linux"/>
+  <img src="assets/carrera-galope-2.svg" width="100%" alt="Carrera de caballos con mi stack en banderines: Python, TypeScript, C#, React, Next.js, FastAPI, Unity, WebXR, Blender, Supabase, PostgreSQL, Firebase, Docker, Linux"/>
 </p>
 
 <h3 align="center">✦ Actividad ✦</h3>
@@ -59,7 +57,7 @@
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
-  <img src="assets/emblema.svg" width="360" alt="Emblema: jinete galopando sobre un globo dentro de una herradura, con Bogotá, el mundo y 2026"/>
+  <img src="assets/emblema-2.svg" width="360" alt="Emblema: jinete galopando sobre un globo dentro de una herradura, con Bogotá, el mundo y 2026"/>
 </p>
 
 <details>
