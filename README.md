@@ -45,7 +45,7 @@
 <h3 align="center">✦ Stack · la carrera ✦</h3>
 
 <p align="center">
-  <img src="assets/carrera-galope-3.svg" width="100%" alt="Carrera de caballos con mi stack en banderines: Python, TypeScript, C#, React, Next.js, FastAPI, Unity, WebXR, Blender, Supabase, PostgreSQL, Firebase, Docker, Linux"/>
+  <img src="assets/carrera-galope-4.svg" width="100%" alt="Carrera de caballos con mi stack en banderines: Python, TypeScript, C#, React, Next.js, FastAPI, Unity, WebXR, Blender, Supabase, PostgreSQL, Firebase, Docker, Linux"/>
 </p>
 
 <h3 align="center">✦ Actividad ✦</h3>
@@ -57,7 +57,7 @@
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
-  <img src="assets/emblema-3.svg" width="360" alt="Emblema: jinete galopando sobre un globo dentro de una herradura, con Bogotá, el mundo y 2026"/>
+  <img src="assets/emblema-4.svg" width="360" alt="Emblema: jinete galopando sobre un globo dentro de una herradura, con Bogotá, el mundo y 2026"/>
 </p>
 
 <details>
